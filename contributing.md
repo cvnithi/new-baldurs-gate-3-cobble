@@ -200,4 +200,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Baldur's Gate 3 · Updated 2026-12-06 · Shared under the MIT License*
+*Baldur's Gate 3 · Updated 2026-12-08 · Shared under the MIT License*
